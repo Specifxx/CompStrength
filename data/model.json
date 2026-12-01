@@ -1,33 +1,33 @@
 {
   "version": 1,
-  "trainedAt": "2026-11-30T15:28:46.808102+00:00",
-  "trainingGames": 19939,
+  "trainedAt": "2026-12-01T22:40:34.615108+00:00",
+  "trainingGames": 19995,
   "coefficients": {
-    "scoreDiffWeight": 0.0627391585939938,
-    "synergyWeight": 0.08026115146492842,
-    "matchupWeight": 0.04419532951695079,
+    "scoreDiffWeight": 0.06583102267293635,
+    "synergyWeight": 0.10462939594529296,
+    "matchupWeight": 0.03079984063580106,
     "presenceWeight": 0.0,
-    "teamEloWeight": 0.045630319057705065,
-    "playerEloWeight": 0.04874810632361519,
-    "profWeight": 0.012975577446661982,
-    "blueSideBias": 0.1407714864258495,
+    "teamEloWeight": 0.044434365173341046,
+    "playerEloWeight": 0.049835872374154516,
+    "profWeight": 0.015069354438334548,
+    "blueSideBias": 0.14030777436281888,
     "intercept": 0.0
   },
   "draftOnlyCoefficients": {
-    "scoreDiffWeight": 0.07561167979966926,
+    "scoreDiffWeight": 0.07666816725449434,
     "synergyWeight": 0.0,
-    "matchupWeight": 0.057700556254303044,
+    "matchupWeight": 0.03658055974313589,
     "presenceWeight": 0.0,
     "teamEloWeight": 0.0,
     "playerEloWeight": 0.0,
     "profWeight": 0.0,
-    "blueSideBias": 0.13775566302842762,
+    "blueSideBias": 0.13806178981000092,
     "intercept": 0.0
   },
   "metrics": {
-    "logLoss": 0.6260922440440401,
-    "accuracy": 0.6476754100005016,
-    "baselineAccuracy": 0.5339786348362505,
+    "logLoss": 0.626600838936974,
+    "accuracy": 0.6490622655663916,
+    "baselineAccuracy": 0.5342335583895974,
     "note": ""
   }
 }
