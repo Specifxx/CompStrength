@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:47:44.273042+00:00",
+  "generatedAt": "2026-12-03T03:54:42.757475+00:00",
   "folds": 7,
   "testGames": 17496,
   "metrics": {
@@ -28,13 +28,13 @@
   "calibration": [
     {
       "bucket": "0.0-0.2",
-      "predictedMean": 0.13171053723433676,
+      "predictedMean": 0.13171053723433693,
       "actualWinRate": 0.1882591093117409,
       "count": 988
     },
     {
       "bucket": "0.2-0.4",
-      "predictedMean": 0.3171441053062716,
+      "predictedMean": 0.3171441053062717,
       "actualWinRate": 0.34450197989643616,
       "count": 3283
     },
@@ -544,7 +544,7 @@
         "testGames": 797,
         "accuracy": 0.6110414052697616,
         "baselineAccuracy": 0.5043914680050188,
-        "logLoss": 0.6591094675867126,
+        "logLoss": 0.6591094675867124,
         "blueWinRate": 0.5043914680050188
       },
       {
@@ -568,7 +568,7 @@
         "testGames": 546,
         "accuracy": 0.6776556776556777,
         "baselineAccuracy": 0.5384615384615384,
-        "logLoss": 0.6234245071432416,
+        "logLoss": 0.6234245071432414,
         "blueWinRate": 0.5384615384615384
       },
       {
@@ -592,7 +592,7 @@
         "testGames": 795,
         "accuracy": 0.6578616352201258,
         "baselineAccuracy": 0.5119496855345912,
-        "logLoss": 0.6139728650040721,
+        "logLoss": 0.6139728650040723,
         "blueWinRate": 0.5119496855345912
       },
       {
@@ -680,7 +680,7 @@
         "testGames": 56,
         "accuracy": 0.6607142857142857,
         "baselineAccuracy": 0.5535714285714286,
-        "logLoss": 0.7213845712386661,
+        "logLoss": 0.721384571238666,
         "blueWinRate": 0.44642857142857145
       },
       {
@@ -688,7 +688,7 @@
         "testGames": 60,
         "accuracy": 0.7666666666666667,
         "baselineAccuracy": 0.6333333333333333,
-        "logLoss": 0.5640390940614075,
+        "logLoss": 0.5640390940614076,
         "blueWinRate": 0.6333333333333333
       },
       {
@@ -728,7 +728,7 @@
         "testGames": 613,
         "accuracy": 0.6623164763458401,
         "baselineAccuracy": 0.5236541598694943,
-        "logLoss": 0.6239778639004187,
+        "logLoss": 0.6239778639004188,
         "blueWinRate": 0.5236541598694943
       },
       {
@@ -752,7 +752,7 @@
         "testGames": 385,
         "accuracy": 0.6103896103896104,
         "baselineAccuracy": 0.5428571428571428,
-        "logLoss": 0.6639995859249059,
+        "logLoss": 0.663999585924906,
         "blueWinRate": 0.5428571428571428
       },
       {
@@ -800,7 +800,7 @@
         "testGames": 766,
         "accuracy": 0.6631853785900783,
         "baselineAccuracy": 0.5365535248041775,
-        "logLoss": 0.6145100743581038,
+        "logLoss": 0.6145100743581037,
         "blueWinRate": 0.5365535248041775
       },
       {
@@ -808,7 +808,7 @@
         "testGames": 80,
         "accuracy": 0.675,
         "baselineAccuracy": 0.5625,
-        "logLoss": 0.5906252596699127,
+        "logLoss": 0.5906252596699131,
         "blueWinRate": 0.5625
       }
     ],
@@ -842,7 +842,7 @@
         "testGames": 900,
         "accuracy": 0.5977777777777777,
         "baselineAccuracy": 0.5277777777777778,
-        "logLoss": 0.6761009083421069,
+        "logLoss": 0.6761009083421067,
         "blueWinRate": 0.5277777777777778
       },
       {
@@ -850,7 +850,7 @@
         "testGames": 889,
         "accuracy": 0.6479190101237345,
         "baselineAccuracy": 0.5511811023622047,
-        "logLoss": 0.6495276002261119,
+        "logLoss": 0.6495276002261121,
         "blueWinRate": 0.5511811023622047
       },
       {
@@ -882,7 +882,7 @@
         "testGames": 531,
         "accuracy": 0.6271186440677966,
         "baselineAccuracy": 0.5630885122410546,
-        "logLoss": 0.6495705808494012,
+        "logLoss": 0.6495705808494011,
         "blueWinRate": 0.5630885122410546
       },
       {
@@ -898,7 +898,7 @@
         "testGames": 528,
         "accuracy": 0.6306818181818182,
         "baselineAccuracy": 0.5435606060606061,
-        "logLoss": 0.6466331253621505,
+        "logLoss": 0.6466331253621503,
         "blueWinRate": 0.5435606060606061
       },
       {
@@ -906,7 +906,7 @@
         "testGames": 503,
         "accuracy": 0.6719681908548708,
         "baselineAccuracy": 0.5546719681908548,
-        "logLoss": 0.6104968247287155,
+        "logLoss": 0.6104968247287156,
         "blueWinRate": 0.5546719681908548
       },
       {
@@ -922,7 +922,7 @@
         "testGames": 409,
         "accuracy": 0.6943765281173594,
         "baselineAccuracy": 0.5672371638141809,
-        "logLoss": 0.5801845334447442,
+        "logLoss": 0.5801845334447441,
         "blueWinRate": 0.5672371638141809
       },
       {
@@ -930,7 +930,7 @@
         "testGames": 396,
         "accuracy": 0.7146464646464646,
         "baselineAccuracy": 0.547979797979798,
-        "logLoss": 0.5639337165414086,
+        "logLoss": 0.5639337165414087,
         "blueWinRate": 0.547979797979798
       },
       {
@@ -962,7 +962,7 @@
         "testGames": 368,
         "accuracy": 0.6358695652173914,
         "baselineAccuracy": 0.5217391304347826,
-        "logLoss": 0.6430639929852787,
+        "logLoss": 0.6430639929852788,
         "blueWinRate": 0.5217391304347826
       },
       {
@@ -1018,7 +1018,7 @@
         "testGames": 289,
         "accuracy": 0.6851211072664359,
         "baselineAccuracy": 0.5224913494809689,
-        "logLoss": 0.5902983343892159,
+        "logLoss": 0.590298334389216,
         "blueWinRate": 0.5224913494809689
       },
       {
@@ -1026,7 +1026,7 @@
         "testGames": 283,
         "accuracy": 0.6537102473498233,
         "baselineAccuracy": 0.5724381625441696,
-        "logLoss": 0.6403379227898038,
+        "logLoss": 0.6403379227898041,
         "blueWinRate": 0.5724381625441696
       },
       {
@@ -1034,7 +1034,7 @@
         "testGames": 280,
         "accuracy": 0.65,
         "baselineAccuracy": 0.5357142857142857,
-        "logLoss": 0.6245410624042378,
+        "logLoss": 0.6245410624042379,
         "blueWinRate": 0.5357142857142857
       },
       {
@@ -1050,7 +1050,7 @@
         "testGames": 241,
         "accuracy": 0.5850622406639004,
         "baselineAccuracy": 0.5518672199170125,
-        "logLoss": 0.6545085464306759,
+        "logLoss": 0.6545085464306758,
         "blueWinRate": 0.44813278008298757
       },
       {
@@ -1090,7 +1090,7 @@
         "testGames": 183,
         "accuracy": 0.6502732240437158,
         "baselineAccuracy": 0.6120218579234973,
-        "logLoss": 0.6599024544667673,
+        "logLoss": 0.6599024544667671,
         "blueWinRate": 0.6120218579234973
       },
       {
@@ -1106,7 +1106,7 @@
         "testGames": 157,
         "accuracy": 0.5732484076433121,
         "baselineAccuracy": 0.554140127388535,
-        "logLoss": 0.6733043371450601,
+        "logLoss": 0.67330433714506,
         "blueWinRate": 0.554140127388535
       },
       {
@@ -1114,7 +1114,7 @@
         "testGames": 151,
         "accuracy": 0.609271523178808,
         "baselineAccuracy": 0.5894039735099338,
-        "logLoss": 0.6531576915749743,
+        "logLoss": 0.6531576915749744,
         "blueWinRate": 0.5894039735099338
       },
       {
@@ -1122,7 +1122,7 @@
         "testGames": 149,
         "accuracy": 0.7181208053691275,
         "baselineAccuracy": 0.5167785234899329,
-        "logLoss": 0.6034307185419362,
+        "logLoss": 0.6034307185419365,
         "blueWinRate": 0.5167785234899329
       },
       {
@@ -1146,7 +1146,7 @@
         "testGames": 85,
         "accuracy": 0.6352941176470588,
         "baselineAccuracy": 0.5411764705882353,
-        "logLoss": 0.6573755378390345,
+        "logLoss": 0.6573755378390342,
         "blueWinRate": 0.5411764705882353
       },
       {
@@ -1162,7 +1162,7 @@
         "testGames": 71,
         "accuracy": 0.5633802816901409,
         "baselineAccuracy": 0.5070422535211268,
-        "logLoss": 0.6711599127384873,
+        "logLoss": 0.6711599127384874,
         "blueWinRate": 0.49295774647887325
       },
       {
@@ -1170,7 +1170,7 @@
         "testGames": 63,
         "accuracy": 0.5396825396825397,
         "baselineAccuracy": 0.5714285714285714,
-        "logLoss": 0.7001770875599634,
+        "logLoss": 0.700177087559963,
         "blueWinRate": 0.5714285714285714
       },
       {
@@ -1178,7 +1178,7 @@
         "testGames": 61,
         "accuracy": 0.5081967213114754,
         "baselineAccuracy": 0.6065573770491803,
-        "logLoss": 0.8576331714680657,
+        "logLoss": 0.8576331714680644,
         "blueWinRate": 0.6065573770491803
       },
       {
@@ -1186,7 +1186,7 @@
         "testGames": 56,
         "accuracy": 0.6607142857142857,
         "baselineAccuracy": 0.5535714285714286,
-        "logLoss": 0.7213845712386661,
+        "logLoss": 0.721384571238666,
         "blueWinRate": 0.44642857142857145
       },
       {
@@ -1194,7 +1194,7 @@
         "testGames": 55,
         "accuracy": 0.6,
         "baselineAccuracy": 0.5636363636363636,
-        "logLoss": 0.6142130745035845,
+        "logLoss": 0.6142130745035844,
         "blueWinRate": 0.5636363636363636
       },
       {
@@ -1218,7 +1218,7 @@
         "testGames": 42,
         "accuracy": 0.5476190476190477,
         "baselineAccuracy": 0.5952380952380952,
-        "logLoss": 0.7089166961381013,
+        "logLoss": 0.7089166961381012,
         "blueWinRate": 0.40476190476190477
       },
       {
@@ -1234,7 +1234,7 @@
         "testGames": 75,
         "accuracy": 0.68,
         "baselineAccuracy": 0.56,
-        "logLoss": 0.6410426132610586,
+        "logLoss": 0.6410426132610587,
         "blueWinRate": 0.56
       }
     ]
