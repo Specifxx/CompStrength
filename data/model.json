@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "trainedAt": "2026-12-09T17:57:33.922383+00:00",
+  "trainedAt": "2026-12-10T19:44:34.986555+00:00",
   "trainingGames": 19939,
   "coefficients": {
-    "scoreDiffWeight": 0.06273915859399383,
-    "synergyWeight": 0.08026115146492836,
-    "matchupWeight": 0.04419532951695117,
+    "scoreDiffWeight": 0.06273915859399394,
+    "synergyWeight": 0.08026115146492813,
+    "matchupWeight": 0.044195329516952674,
     "presenceWeight": 0.0,
-    "teamEloWeight": 0.04563031905770502,
-    "playerEloWeight": 0.04874810632361525,
-    "profWeight": 0.012975577446662086,
-    "blueSideBias": 0.14077148642584955,
+    "teamEloWeight": 0.04563031905770484,
+    "playerEloWeight": 0.048748106323615474,
+    "profWeight": 0.01297557744666251,
+    "blueSideBias": 0.14077148642584972,
     "intercept": 0.0
   },
   "draftOnlyCoefficients": {
